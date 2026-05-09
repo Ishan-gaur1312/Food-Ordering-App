@@ -1,0 +1,52 @@
+<html>
+<head>
+  <title>Food Ordering App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1 class="title">🍔 Online Food Ordering</h1>
+
+  <div class="container">
+
+    <!-- FOOD MENU -->
+    <div class="menu">
+      <h2>Food Menu</h2>
+
+      <input type="text" id="search" placeholder="Search food..." onkeyup="searchFood()">
+
+      <div id="foodList" class="food-list"></div>
+    </div>
+
+    <!-- CART -->
+    <div class="cart">
+      <h2>🛒 Cart</h2>
+
+      <div id="cartItems"></div>
+
+      <hr>
+
+      <p><b>Total:</b> ₹<span id="total">0</span></p>
+      <p><b>Discount:</b> ₹<span id="discount">0</span></p>
+      <p><b>Delivery Charge:</b> ₹<span id="delivery">0</span></p>
+      <p><b>Final Amount:</b> ₹<span id="finalAmount">0</span></p>
+
+      <input type="text" id="coupon" placeholder="Enter Coupon Code">
+      <button onclick="applyCoupon()">Apply Coupon</button>
+
+      <button class="checkout" onclick="checkout()">Checkout</button>
+
+      <p id="message"></p>
+
+      <hr>
+
+      <!-- ORDER HISTORY -->
+      <h2>📜 Order History</h2>
+      <div id="orderHistory"></div>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
